@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>月の満ち欠けスタディ</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌙 月の満ち欠けスタディ 🌙</h1>
+            <p class="subtitle">月の名前を楽しく覚えよう！</p>
+        </header>
+
+        <div id="homeScreen" class="screen active">
+            <div class="moon-grid">
+                <div class="moon-card" data-phase="new-moon">
+                    <div class="moon-icon">🌑</div>
+                    <h3>新月</h3>
+                    <p class="moon-subtitle">しんげつ</p>
+                </div>
+
+                <div class="moon-card" data-phase="waxing-crescent">
+                    <div class="moon-icon">🌒</div>
+                    <h3>三日月</h3>
+                    <p class="moon-subtitle">みかづき</p>
+                </div>
+
+                <div class="moon-card" data-phase="first-quarter">
+                    <div class="moon-icon">🌓</div>
+                    <h3>上弦の月</h3>
+                    <p class="moon-subtitle">じょうげんのつき</p>
+                </div>
+
+                <div class="moon-card" data-phase="waxing-gibbous">
+                    <div class="moon-icon">🌔</div>
+                    <h3>十三夜月</h3>
+                    <p class="moon-subtitle">じゅうさんやづき</p>
+                </div>
+
+                <div class="moon-card" data-phase="full-moon">
+                    <div class="moon-icon">🌕</div>
+                    <h3>満月</h3>
+                    <p class="moon-subtitle">まんげつ</p>
+                </div>
+
+                <div class="moon-card" data-phase="waning-gibbous">
+                    <div class="moon-icon">🌖</div>
+                    <h3>十六夜月</h3>
+                    <p class="moon-subtitle">いざよいづき</p>
+                </div>
+
+                <div class="moon-card" data-phase="last-quarter">
+                    <div class="moon-icon">🌗</div>
+                    <h3>下弦の月</h3>
+                    <p class="moon-subtitle">かげんのつき</p>
+                </div>
+
+                <div class="moon-card" data-phase="waning-crescent">
+                    <div class="moon-icon">🌘</div>
+                    <h3>有明月</h3>
+                    <p class="moon-subtitle">ありあけづき</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="detailScreen" class="screen">
+            <button class="back-button">← トップに戻る</button>
+            <div class="detail-content">
+                <div class="detail-moon-icon"></div>
+                <h2 class="detail-title"></h2>
+                <p class="detail-subtitle"></p>
+                <div class="detail-info">
+                    <h3>詳しい説明</h3>
+                    <p class="detail-description"></p>
+                    <div class="detail-facts">
+                        <h3>豆知識</h3>
+                        <ul class="facts-list"></ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
